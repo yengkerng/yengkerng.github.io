@@ -25,6 +25,8 @@
       min-height: 100vh;
       min-height: 100dvh;
       display: flex;
+      flex-direction: column;
+      gap: 20px;
       align-items: center;
       justify-content: center;
       padding: 24px;
@@ -34,13 +36,21 @@
       display: block;
       width: min(100%, 640px);
       height: auto;
-      max-height: calc(100vh - 48px);
-      max-height: calc(100dvh - 48px);
+      max-height: calc(100vh - 48px - 20px - 1.5rem);
+      max-height: calc(100dvh - 48px - 20px - 1.5rem);
       object-fit: contain;
+    }
+
+    p {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      color: #000;
     }
   </style>
 </head>
 <body>
   <img src="img/lacan.png" width="3704" height="3232" alt="Lacan's graph of desire, with a red loop drawn through it" />
+  <p>yeng (at) icloud.com</p>
 </body>
 </html>
