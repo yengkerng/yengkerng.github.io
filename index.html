@@ -11,13 +11,13 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yeng Tan · Lekondo</title>
-  <meta name="description" content="Yeng Tan is building Lekondo, a living ontology of aesthetics." />
+  <title>Yeng Tan</title>
+  <meta name="description" content="I'm building Lekondo, a living ontology of aesthetics." />
   <link rel="canonical" href="https://www.yengtan.com/" />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://www.yengtan.com/" />
-  <meta property="og:title" content="Yeng Tan · Lekondo" />
-  <meta property="og:description" content="Yeng Tan is building Lekondo, a living ontology of aesthetics." />
+  <meta property="og:title" content="Yeng Tan" />
+  <meta property="og:description" content="I'm building Lekondo, a living ontology of aesthetics." />
   <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
@@ -39,32 +39,31 @@
     body {
       min-height: 100vh;
       min-height: 100dvh;
+      position: relative;
       display: flex;
-      flex-direction: column;
       align-items: center;
-      padding: 30px 24px;
+      justify-content: center;
+      padding: calc(30px + 1.5rem + 20px) 24px;
+    }
+
+    img {
+      display: block;
+      width: min(100%, 640px);
+      height: auto;
+      max-height: calc(100vh - 2 * (30px + 1.5rem + 20px));
+      max-height: calc(100dvh - 2 * (30px + 1.5rem + 20px));
+      object-fit: contain;
+    }
+
+    p {
       font-family: "Times New Roman", Times, serif;
-    }
-
-    main {
-      width: min(100%, 520px);
-      margin: auto 0;
-      padding: 40px 0;
-      font-size: 17px;
-      line-height: 26px;
-      color: #111;
-    }
-
-    h1 { font-size: inherit; font-weight: normal; }
-
-    main p { margin-top: 26px; }
-
-    main a { text-decoration: underline; text-underline-offset: 3px; }
-
-    footer {
       font-size: 15px;
       line-height: 1.5rem;
       color: #767676;
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 30px;
       text-align: center;
     }
 
@@ -73,10 +72,7 @@
   </style>
 </head>
 <body>
-  <main>
-    <h1>Yeng Tan</h1>
-    <p>I'm building <a href="https://lekondo.com/">Lekondo</a>, a living ontology of aesthetics.</p>
-  </main>
-  <footer>(((<a href="mailto:legrandautre@icloud.com">legrandautre@icloud.com</a>)))</footer>
+  <img src="img/lacan.png" width="3704" height="3232" alt="" />
+  <p>(((<a href="mailto:legrandautre@icloud.com">legrandautre@icloud.com</a>)))</p>
 </body>
 </html>
