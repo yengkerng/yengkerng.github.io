@@ -11,10 +11,25 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yeng Tan</title>
-  <meta name="description" content="Yeng Tan" />
+  <title>Yeng Tan · Lekondo</title>
+  <meta name="description" content="Yeng Tan is building Lekondo, a living ontology of aesthetics." />
+  <link rel="canonical" href="https://www.yengtan.com/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://www.yengtan.com/" />
+  <meta property="og:title" content="Yeng Tan · Lekondo" />
+  <meta property="og:description" content="Yeng Tan is building Lekondo, a living ontology of aesthetics." />
+  <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yeng Tan",
+    "url": "https://www.yengtan.com/",
+    "worksFor": { "@type": "Organization", "name": "Lekondo", "url": "https://lekondo.com/" }
+  }
+  </script>
 
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -24,64 +39,33 @@
     body {
       min-height: 100vh;
       min-height: 100dvh;
-      position: relative;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: center;
-      padding: calc(30px + 1.5rem + 20px) 24px;
-    }
-
-    button {
-      appearance: none;
-      border: 0;
-      background: transparent;
-      font: inherit;
-      color: inherit;
-      cursor: pointer;
-      display: block;
-      width: min(100%, 640px);
-    }
-
-    [hidden] { display: none !important; }
-
-    button > * { animation: fade 0.45s ease; }
-
-    @keyframes fade { from { opacity: 0; } }
-
-    @media (prefers-reduced-motion: reduce) {
-      button > * { animation: none; }
-    }
-
-    img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: calc(100vh - 2 * (30px + 1.5rem + 20px));
-      max-height: calc(100dvh - 2 * (30px + 1.5rem + 20px));
-      object-fit: contain;
-    }
-
-    p {
+      padding: 30px 24px;
       font-family: "Times New Roman", Times, serif;
-      font-size: 15px;
-      line-height: 1.5rem;
-      color: #767676;
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 30px;
-      text-align: center;
     }
 
-    #bio {
-      display: block;
-      max-width: 520px;
-      margin: 0 auto;
-      font-family: "Times New Roman", Times, serif;
+    main {
+      width: min(100%, 520px);
+      margin: auto 0;
+      padding: 40px 0;
       font-size: 17px;
       line-height: 26px;
       color: #111;
-      text-align: left;
+    }
+
+    h1 { font-size: inherit; font-weight: normal; }
+
+    main p { margin-top: 26px; }
+
+    main a { text-decoration: underline; text-underline-offset: 3px; }
+
+    footer {
+      font-size: 15px;
+      line-height: 1.5rem;
+      color: #767676;
+      text-align: center;
     }
 
     a { color: inherit; text-decoration: none; }
@@ -89,23 +73,10 @@
   </style>
 </head>
 <body>
-  <button type="button" id="turn" aria-expanded="false">
-    <img id="graph" src="img/lacan.png" width="3704" height="3232" alt="Lacan's graph of desire, with a red loop drawn through it" />
-    <span id="bio" hidden>hello this is yeng, the lekondo person, here is some context, i've had brief stints as a monk, and it occurs to me that throughout these ideological benders i've really only ever been investigating the same question, of our relationship with nature, and by nature i mean everything that is of nature, not just the trees and kākāpō but also our desires and our compulsion to transcend them and language has always fascinated me as a prism through which we apprehend reality, and i often wonder whether one could begin with a phenomenology, capture it in an ontology, construct a model, and arrive, on the other side, at something resembling the original experience, which is perhaps what an artist does, an artist being someone sensitive to a preconscious convergence of emotion and intellect taking place in the world, who gives it form through a medium of their choosing, and the great ones seem to possess the miraculous ability to excavate something so particular to themselves that it becomes universally recognizable</span>
-  </button>
-  <p>(((<a href="mailto:legrandautre@icloud.com">legrandautre@icloud.com</a>)))</p>
-  <script>
-    (function () {
-      var turn = document.getElementById('turn');
-      var graph = document.getElementById('graph');
-      var bio = document.getElementById('bio');
-      turn.addEventListener('click', function () {
-        var open = bio.hidden;
-        bio.hidden = !open;
-        graph.hidden = open;
-        turn.setAttribute('aria-expanded', String(open));
-      });
-    })();
-  </script>
+  <main>
+    <h1>Yeng Tan</h1>
+    <p>I'm building <a href="https://lekondo.com/">Lekondo</a>, a living ontology of aesthetics.</p>
+  </main>
+  <footer>(((<a href="mailto:legrandautre@icloud.com">legrandautre@icloud.com</a>)))</footer>
 </body>
 </html>
